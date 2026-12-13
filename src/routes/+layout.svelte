@@ -36,9 +36,9 @@
 	</div>
 {/if}
 <div
-	class="w-full fixed text-end z-40 top-0 p-5 text-zinc-900 dark:text-white flex justify-end gap-2"
+	class="w-full fixed text-end z-40 top-0 p-5 text-zinc-900 dark:text-white flex justify-end gap-2 pointer-events-none"
 >
-	<a class="btn-icon" href={`${base}/edit`}>
+	<a class="btn-icon pointer-events-auto" href={`${base}/edit`}>
 		<Icon symbol="bi-three-dots-vertical" />
 	</a>
 </div>

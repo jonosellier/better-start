@@ -13,6 +13,13 @@
 	--color-700: #1d4ed8;
 	--color-800: #1e40af;
 	--color-900: #172554;
+	--scrollbar-thumb: #a1a1aa;
+	--scrollbar-track: #f4f4f5;
+}
+
+.dark {
+	--scrollbar-thumb: #52525b;
+	--scrollbar-track: #18181b;
 }
 
 .btn {
@@ -61,4 +68,10 @@
 	border-color: var(--color-600) !important;
 	background-color: var(--color-600) !important;
 	color: var(--color-100) !important;
+}
+
+/* Scrollbars */
+* {
+	scrollbar-width: thin;
+	scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
 }
